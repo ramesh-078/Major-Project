@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "admin-dashboard",
   "version": "0.1.0",
   "private": true,
@@ -36,5 +37,9 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+=======
+  "dependencies": {
+    "react-router-dom": "^7.10.1"
+>>>>>>> f2191a301c9f4f4ba856437d8116df9d5947349f
   }
 }
